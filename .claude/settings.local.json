@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(py --list 2>/dev/null || where python 2>/dev/null)",
+      "Bash(start:*)",
+      "Bash(py:*)"
+    ]
+  }
+}
